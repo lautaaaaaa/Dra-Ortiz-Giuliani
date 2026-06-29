@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dra. Bruni Ortiz Giuliani — Ortodoncista Board Certified en Dorado y Yauco, Puerto Rico. Invisalign Platinum Provider, brackets tradicionales y estéticos. Primera evaluación gratis." />
+  <meta name="keywords" content="ortodoncia, ortodoncista, Dorado, Yauco, Puerto Rico, Invisalign, brackets, OGO Braces, Dra Ortiz Giuliani, braces, ortopedia dentofacial" />
+  <meta property="og:title" content="OGO Braces · Ortodoncia Especializada en Dorado y Yauco, PR" />
+  <meta property="og:description" content="Dra. Bruni Ortiz Giuliani, D.M.D., M.S. — Board Certified Orthodontist. Invisalign Platinum Provider. Primera evaluación gratis." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#1B3A4B" />
+  <title>OGO Braces · Ortodoncia Especializada en Dorado y Yauco, PR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20260628" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦷</text></svg>" />
+</head>
+<body>
+
+  <!-- ════ NAV ════ -->
+  <nav class="nav" id="main-nav" aria-label="Navegación principal">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="#" class="nav__logo" aria-label="Inicio OGO Braces">
+          <span class="nav__logo-name">OGO Braces</span>
+          <span class="nav__logo-sub">Ortodoncia · Dorado & Yauco, PR</span>
+        </a>
+        <ul class="nav__links">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#doctora">La Doctora</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#ubicacion">Ubicaciones</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a href="#booking" class="nav__cta">Agendar Cita</a>
+          <button class="nav__hamburger" aria-label="Menú" aria-expanded="false" id="nav-hamburger">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════ HERO ════ -->
+  <section class="hero" id="inicio" aria-label="Inicio">
+    <div class="hero__bg">
+      <img src="assets/img/hero.jpg" alt="Consultorio OGO Braces en Dorado" loading="eager" fetchpriority="high" />
+    </div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__portrait" aria-hidden="true">
+      <img src="assets/img/doctor.jpg" alt="Dra. Bruni Ortiz Giuliani" />
+    </div>
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__eyebrow">
+          <span class="hero__dot" aria-hidden="true"></span>
+          <span class="hero__eyebrow-text">Ortodoncia & Ortopedia Dentofacial · Puerto Rico</span>
+        </div>
+        <h1 class="hero__title">
+          Tu sonrisa es<br>
+          <em>tu cara al mundo</em>
+        </h1>
+        <p class="hero__sub">Dra. Bruni Ortiz Giuliani — Board Certified Orthodontist & Platinum Invisalign Provider. Primera evaluación completamente gratis.</p>
+        <div class="hero__actions">
+          <a href="#booking" class="btn btn-primary">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Reservar Evaluación Gratis
+          </a>
+          <a href="https://wa.me/17872702737?text=Hola%20Dra.%20Ortiz%2C%20me%20gustar%C3%ADa%20agendar%20una%20evaluaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.117 1.534 5.849L0 24l6.335-1.512A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.814 9.814 0 01-5.003-1.373l-.359-.212-3.754.897.934-3.65-.235-.374A9.799 9.799 0 012.182 12C2.182 6.576 6.576 2.182 12 2.182S21.818 6.576 21.818 12 17.424 21.818 12 21.818z"/></svg>
+            Escribir por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ TRUST STRIP ════ -->
+  <section class="trust-strip" aria-label="Indicadores de confianza">
+    <div class="container">
+      <div class="trust-strip__grid">
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__num">4.6 ⭐</span>
+          <span class="trust-strip__label">en Google Maps · 8 reseñas</span>
+        </div>
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__num" data-count-to="500" data-suffix="+">500+</span>
+          <span class="trust-strip__label">Pacientes satisfechos</span>
+        </div>
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__icon" aria-hidden="true">🎓</span>
+          <span class="trust-strip__label">Board Certified · American Board of Orthodontics</span>
+        </div>
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__icon" aria-hidden="true">💎</span>
+          <span class="trust-strip__label">Platinum Invisalign Provider</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ TESTIMONIOS ════ -->
+  <section id="testimonios" aria-labelledby="testimonios-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Testimonios</span>
+        <h2 id="testimonios-title">Lo que dicen nuestros pacientes</h2>
+        <p>Reseñas reales de personas que confiaron en nosotros.</p>
+      </div>
+      <div class="reviews__grid">
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__left">
+              <div class="review-avatar" style="background:#4A90D9" aria-hidden="true">M</div>
+              <div>
+                <span class="review-card__name">María R.</span>
+                <span class="review-card__date">Paciente verificada</span>
+              </div>
+            </div>
+            <svg class="google-g" viewBox="0 0 24 24" aria-label="Google review">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">"Servicio excelente... amables e informados sobre mi proceso dental."</p>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__left">
+              <div class="review-avatar" style="background:#E67E22" aria-hidden="true">C</div>
+              <div>
+                <span class="review-card__name">Carlos P.</span>
+                <span class="review-card__date">Paciente verificado</span>
+              </div>
+            </div>
+            <svg class="google-g" viewBox="0 0 24 24" aria-label="Google review">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">"Excelente servicio, personal amable, establecimiento limpio. Muy recomendable."</p>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__left">
+              <div class="review-avatar" style="background:#27AE60" aria-hidden="true">L</div>
+              <div>
+                <span class="review-card__name">Laura S.</span>
+                <span class="review-card__date">Paciente verificada</span>
+              </div>
+            </div>
+            <svg class="google-g" viewBox="0 0 24 24" aria-label="Google review">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">"Excelente servicio y muy amables con los niños. Grandes profesionales."</p>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:2rem;">
+        <a href="https://maps.app.goo.gl/ZVAkEsvNBzonTgW88" target="_blank" rel="noopener noreferrer"
+           class="btn btn-ghost-dark" style="display:inline-flex; align-items:center; gap:0.5rem;">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+          </svg>
+          Ver todas las reseñas en Google Maps
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ ANTES / DESPUÉS ════ -->
+  <section class="ba-section" aria-labelledby="ba-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" style="color:var(--gold-light)">Resultados reales</span>
+        <h2 id="ba-title" style="color:var(--text-light)">Antes y después</h2>
+        <p style="color:rgba(248,248,246,0.7)">Cada sonrisa cuenta una historia de transformación.</p>
+      </div>
+      <div class="ba-grid">
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="1" role="img" aria-label="Antes y después de Ortodoncia con Invisalign">
+            <div class="ba-slider__before"><img src="assets/img/ba-invisalign-antes.png" alt="Antes ortodoncia Invisalign" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-1"><img src="assets/img/ba-invisalign-despues.png" alt="Después ortodoncia Invisalign" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-1" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">&#8249;&#8250;</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Invisalign</div>
+        </div>
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="2" role="img" aria-label="Antes y después de Blanqueamiento">
+            <div class="ba-slider__before"><img src="assets/img/ba-blanqueamiento-antes.png" alt="Antes blanqueamiento" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-2"><img src="assets/img/ba-blanqueamiento-despues.png" alt="Después blanqueamiento" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-2" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">&#8249;&#8250;</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Blanqueamiento</div>
+        </div>
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="3" role="img" aria-label="Antes y después de Implante Dental">
+            <div class="ba-slider__before"><img src="assets/img/ba-implante-antes.png" alt="Antes implante dental" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-3"><img src="assets/img/ba-implante-despues.png" alt="Después implante dental" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-3" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">&#8249;&#8250;</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Brackets Tradicionales</div>
+        </div>
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="4" role="img" aria-label="Antes y después de Carillas">
+            <div class="ba-slider__before"><img src="assets/img/ba-carillas-antes.png" alt="Antes carillas" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-4"><img src="assets/img/ba-carillas-despues.png" alt="Después carillas" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-4" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">&#8249;&#8250;</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Brackets Estéticos</div>
+        </div>
+      </div>
+      <p class="ba-note" style="color:rgba(248,248,246,0.75)">Estas imágenes son de ejemplo. Los resultados reales se actualizarán próximamente.</p>
+    </div>
+  </section>
+
+  <!-- ════ BOOKING ════ -->
+  <section id="booking" aria-labelledby="booking-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Agenda tu consulta</span>
+        <h2 id="booking-title">Primera evaluación gratuita</h2>
+        <p>Selecciona un horario y te confirmamos en menos de 24 horas.</p>
+      </div>
+      <div class="booking-grid">
+        <div class="booking-widget reveal" aria-label="Sistema de agenda online">
+          <div class="booking-widget-header">
+            <h3>Evaluación gratuita con la Dra. Ortiz</h3>
+            <p>Selecciona el día y horario disponible</p>
+          </div>
+          <div class="booking-month">
+            <button class="booking-nav" id="booking-prev" aria-label="Mes anterior" disabled>&#8249;</button>
+            <span class="booking-month-label" id="booking-month-label"></span>
+            <button class="booking-nav" id="booking-next" aria-label="Mes siguiente">&#8250;</button>
+          </div>
+          <div class="booking-weekdays" aria-hidden="true">
+            <span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span><span>Vi</span><span>Sá</span><span>Do</span>
+          </div>
+          <div class="booking-days" id="booking-days" role="grid" aria-label="Selecciona una fecha"></div>
+          <div class="booking-slots" id="booking-slots" hidden aria-live="polite">
+            <p class="booking-slots-label">Horarios disponibles</p>
+            <div class="booking-slots-grid">
+              <button class="slot" data-time="8:30 AM">8:30 AM</button>
+              <button class="slot" data-time="9:00 AM">9:00 AM</button>
+              <button class="slot slot--busy" disabled>9:30 AM</button>
+              <button class="slot" data-time="10:00 AM">10:00 AM</button>
+              <button class="slot slot--busy" disabled>10:30 AM</button>
+              <button class="slot" data-time="11:00 AM">11:00 AM</button>
+              <button class="slot" data-time="2:00 PM">2:00 PM</button>
+              <button class="slot slot--busy" disabled>2:30 PM</button>
+              <button class="slot" data-time="3:00 PM">3:00 PM</button>
+              <button class="slot" data-time="4:00 PM">4:00 PM</button>
+            </div>
+          </div>
+          <div class="booking-form-wrap" id="booking-form-wrap" hidden>
+            <form class="booking-form" id="booking-form" novalidate>
+              <input type="text" placeholder="Tu nombre" class="booking-input" required />
+              <input type="tel" placeholder="Tu teléfono o WhatsApp" class="booking-input" required />
+              <button type="submit" class="btn btn-primary btn-full booking-confirm">Confirmar turno</button>
+            </form>
+          </div>
+          <div class="booking-success" id="booking-success" hidden>
+            <div class="booking-success-icon" aria-hidden="true">🕐</div>
+            <p><strong>¡Próximamente disponible!</strong></p>
+            <p class="booking-success-sub">Por ahora, escríbenos por WhatsApp y te respondemos al toque.</p>
+          </div>
+          <p class="booking-demo-label" aria-hidden="true">
+            <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Sistema de agenda seguro · Confirmación en menos de 24 hs
+          </p>
+        </div>
+        <div class="booking-contact reveal">
+          <div class="booking-contact-inner">
+            <span class="section-kicker">O contáctanos directo</span>
+            <h3>¿Prefieres hablar con nosotros?</h3>
+            <p>Respondemos en menos de una hora durante el horario de atención.</p>
+            <a href="https://wa.me/17872702737?text=Hola%20Dra.%20Ortiz%2C%20me%20gustar%C3%ADa%20agendar%20una%20evaluaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="booking-wa-btn">
+              <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.117 1.534 5.849L0 24l6.335-1.512A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.814 9.814 0 01-5.003-1.373l-.359-.212-3.754.897.934-3.65-.235-.374A9.799 9.799 0 012.182 12C2.182 6.576 6.576 2.182 12 2.182S21.818 6.576 21.818 12 17.424 21.818 12 21.818z"/></svg>
+              Escribir por WhatsApp
+            </a>
+            <a href="tel:+17872702737" class="booking-phone-btn">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.21 9.69a19.79 19.79 0 01-3.07-8.67A2 2 0 012.11 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.45-.45a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              (787) 270-2737
+            </a>
+            <div class="booking-info-item">
+              <strong>Primera evaluación</strong>
+              <span>Completamente gratuita · Sin compromiso</span>
+            </div>
+            <div class="booking-info-item">
+              <strong>Ortodoncia exclusiva</strong>
+              <span>Brackets, Invisalign, ortopedia dentofacial</span>
+            </div>
+            <div class="booking-info-item">
+              <strong>Dos ubicaciones</strong>
+              <span>Dorado y Yauco, Puerto Rico</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ SERVICIOS ════ -->
+  <section id="servicios" aria-labelledby="servicios-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Tratamientos</span>
+        <h2 id="servicios-title">Servicios especializados</h2>
+        <p>Ortodoncia para todas las edades, con la tecnología más avanzada.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card service-card--featured reveal">
+          <div class="service-card__img">
+            <img src="assets/img/service-cosmetica.jpg" alt="Invisalign - Alineadores invisibles" loading="lazy" />
+            <div class="service-card__badges"><span class="badge badge-laser">💎 Platinum Provider</span></div>
+          </div>
+          <div class="service-card__body">
+            <span class="section-kicker">Lo nuestro</span>
+            <h3 class="service-card__title">Invisalign</h3>
+            <p class="service-card__desc">Alineadores transparentes prácticamente invisibles. Somos Platinum Invisalign Provider — uno de los niveles más altos de experiencia y casos tratados.</p>
+            <a href="#booking" class="service-card__link">Agendar evaluación →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__img">
+            <img src="assets/img/service-implantes.jpg" alt="Brackets tradicionales metálicos" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Brackets Tradicionales</h3>
+            <p class="service-card__desc">Brackets metálicos de alta precisión para niños, adolescentes y adultos. El tratamiento clásico que sigue siendo el más versátil.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__img">
+            <img src="assets/img/service-carillas.jpg" alt="Brackets estéticos de cerámica, zafiro y oro" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Brackets Estéticos</h3>
+            <p class="service-card__desc">Cerámica, zafiro y oro — opciones discretas que se integran con tu sonrisa mientras corrigen la posición de tus dientes.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__img">
+            <img src="assets/img/service-pediatrica.jpg" alt="Wild Smiles - Brackets divertidos para niños" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Wild Smiles</h3>
+            <p class="service-card__desc">Brackets con diseños divertidos — estrellas, flores, corazones y más. Porque los niños también merecen disfrutar su tratamiento.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__img">
+            <img src="assets/img/service-rehabilitacion.jpg" alt="In House Aligners - Alineadores fabricados en el consultorio" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">In House Aligners</h3>
+            <p class="service-card__desc">Alineadores y retenedores fabricados en nuestro propio laboratorio. Ideales para casos menores, con costo más accesible.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__img">
+            <img src="assets/img/service-laser.png" alt="Blanqueamiento dental y protectores bucales" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Blanqueamiento y Mouthguards</h3>
+            <p class="service-card__desc">Blanqueado dental profesional y protectores bucales deportivos en variedad de colores y diseños.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ LA DOCTORA ════ -->
+  <section id="doctora" aria-labelledby="doctora-title">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about__img-wrap reveal">
+          <img class="about__img" src="assets/img/doctor.jpg" alt="Dra. Bruni Marie Ortiz Giuliani — Ortodoncista" loading="lazy" />
+        </div>
+        <div class="about__content reveal">
+          <span class="section-kicker">Sobre la doctora</span>
+          <h2 class="about__name" id="doctora-title">Dra. Bruni Marie Ortiz Giuliani</h2>
+          <p class="about__title">D.M.D., M.S. — Board Certified, American Board of Orthodontics</p>
+          <p class="about__bio">Natural de Yauco, Puerto Rico. Completó su Bachillerato en Biología en la UPR Mayagüez y su D.M.D. en la Escuela de Medicina Dental del Recinto de Ciencias Médicas. Tras su residencia en Odontología General en Montefiore Medical Center (Bronx, NY), fue aceptada en la University of Illinois at Chicago para su especialidad en Ortodoncia y Ortopedia Dentofacial, donde también obtuvo una Maestría en Ciencias Orales y el premio "Postgraduate Clinical Fellow Award".</p>
+          <p class="about__bio">En 2012 se convirtió en la primera mujer puertorriqueña en aprobar los Boards del American Board of Orthodontics con casos terminados durante la residencia — un caso fue exhibido en la convención anual AAO 2013 en Philadelphia. Es miembro de la American Association of Orthodontists, el ABO College of Diplomates, y la Edward H. Angle Society of Orthodontics. Actualmente es Catedrática Auxiliar del Programa de Ortodoncia en la Escuela de Medicina Dental UPR y Platinum Invisalign Provider.</p>
+          <p class="about__bio"><em>"Cada sonrisa que transformamos es una vida que cambia. Eso es lo que me motiva cada día."</em></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ SEGUROS ════ -->
+  <section class="insurance-section" aria-labelledby="seguros-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Planes médicos</span>
+        <h2 id="seguros-title">Aceptamos tu plan</h2>
+        <p>Trabajamos con los principales planes médicos de Puerto Rico.</p>
+      </div>
+      <div class="insurance-grid reveal">
+        <div class="insurance-badge">MCS</div>
+        <div class="insurance-badge">Delta Dental</div>
+        <div class="insurance-badge">Triple-S</div>
+        <div class="insurance-badge">Panamerican</div>
+        <div class="insurance-badge">Humana</div>
+        <div class="insurance-badge">Cigna</div>
+        <div class="insurance-badge">Mapfre</div>
+        <div class="insurance-badge">Y otros</div>
+      </div>
+      <p class="insurance-note reveal">¿No ves tu plan? Llámanos al <a href="tel:+17872702737" style="color:var(--gold-dark);font-weight:500">(787) 270-2737</a> y verificamos tu cobertura.</p>
+    </div>
+  </section>
+
+  <!-- ════ FAQ ════ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Preguntas frecuentes</span>
+        <h2 id="faq-title">Todo lo que necesitas saber</h2>
+        <p>Las dudas más comunes antes de tu primera visita.</p>
+      </div>
+
+      <details class="faq-item reveal" open>
+        <summary>¿Qué es la ortodoncia?<span class="faq-item__icon" aria-hidden="true">+</span></summary>
+        <p class="faq-item__body">La ortodoncia es la ciencia que diagnostica y trata problemas de posición y función de los dientes y las quijadas. Va más allá de la estética — una mordida correcta mejora tu salud oral, tu habla y tu calidad de vida.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Cuál es la diferencia entre un ortodoncista y un dentista?<span class="faq-item__icon" aria-hidden="true">+</span></summary>
+        <p class="faq-item__body">El ortodoncista es un dentista con 2 a 3 años adicionales de especialización exclusiva en ortodoncia y ortopedia dentofacial. La Dra. Ortiz Giuliani se dedica exclusivamente a la ortodoncia — no es dentista general.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Desde qué edad se debe evaluar a un niño?<span class="faq-item__icon" aria-hidden="true">+</span></summary>
+        <p class="faq-item__body">La American Association of Orthodontists recomienda una primera evaluación a los 7 años. No significa que el tratamiento comience a esa edad, pero permite detectar problemas tempranamente y planificar el mejor momento para actuar.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Los adultos también pueden usar braces?<span class="faq-item__icon" aria-hidden="true">+</span></summary>
+        <p class="faq-item__body">¡Por supuesto! Cada vez más adultos buscan tratamiento ortodóntico. Ofrecemos opciones discretas como Invisalign (somos Platinum Provider), brackets de cerámica, zafiro y oro para quienes prefieren la máxima estética.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Cuáles son las señales para buscar evaluación?<span class="faq-item__icon" aria-hidden="true">+</span></summary>
+        <p class="faq-item__body">Dientes de leche perdidos muy temprano o que persisten después de los 13 años, apiñamiento o dientes virados, mordida cruzada o quijadas viradas, dificultad al hablar, masticar o morder, y hábitos como chuparse el dedo o uso prolongado de chupete.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿La primera evaluación tiene costo?<span class="faq-item__icon" aria-hidden="true">+</span></summary>
+        <p class="faq-item__body">No, la evaluación visual inicial es completamente gratis y sin compromiso. Te damos un diagnóstico preliminar y te explicamos las opciones de tratamiento disponibles para tu caso.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Aceptan planes médicos?<span class="faq-item__icon" aria-hidden="true">+</span></summary>
+        <p class="faq-item__body">Sí. Aceptamos MCS, Delta Dental, Triple-S, Panamerican, Humana, Cigna, Mapfre y otros. Si no ves tu plan en la lista, llámanos y verificamos tu cobertura.</p>
+      </details>
+
+      <div class="faq-cta reveal">
+        <p>¿Otra pregunta? Escríbenos sin compromiso.</p>
+        <a href="https://wa.me/17872702737?text=Hola%20Dra.%20Ortiz%2C%20tengo%20una%20pregunta%20sobre%20el%20tratamiento." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Escribir por WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ UBICACIÓN ════ -->
+  <section id="ubicacion" aria-labelledby="ubicacion-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Dos sedes en Puerto Rico</span>
+        <h2 id="ubicacion-title">Nuestras ubicaciones</h2>
+        <p>Dorado y Yauco — elige la que te quede más cerca.</p>
+      </div>
+
+      <!-- DORADO -->
+      <div class="locations-grid reveal">
+        <div class="location-info">
+          <h3>OGO Braces — Dorado</h3>
+          <div class="location-badge">Sede Principal</div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">📍</span>
+            <div><strong>Dirección</strong>Doramar Plaza, Local B2-65<br>Carr. 693 Int. 659, Bo. Maguayo<br>Dorado, PR 00646</div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">📱</span>
+            <div><strong>Teléfono</strong><a href="tel:+17872702737" style="color:var(--gold-dark)">(787) 270-2737</a></div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">✉️</span>
+            <div><strong>Email</strong><a href="mailto:bracesbydrortizva@gmail.com" style="color:var(--gold-dark)">bracesbydrortizva@gmail.com</a></div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">🕐</span>
+            <div><strong>Horario</strong>Lunes a viernes<br>8:30 a.m. – 1:00 p.m.<br>2:00 – 5:30 p.m.</div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">🚗</span>
+            <div><strong>Referencia</strong>Shopping de Krispy Kreme, entrada de Dorado</div>
+          </div>
+          <div style="margin-top:1.75rem">
+            <a href="#booking" class="btn btn-primary" style="display:inline-flex">Agendar consulta</a>
+          </div>
+        </div>
+        <div class="map-wrap reveal">
+          <iframe title="Ubicación OGO Braces Dorado"
+            src="https://maps.google.com/maps?q=Doramar+Plaza+Dorado+PR+00646&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- YAUCO -->
+      <div class="locations-grid reveal" style="margin-top:3rem;">
+        <div class="location-info">
+          <h3>OGO Braces — Yauco</h3>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">📍</span>
+            <div><strong>Dirección</strong>9 Calle Comercio, Suite 102<br>Yauco, PR 00698<br>Altos de Farmacia La Concepción</div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">📱</span>
+            <div><strong>Teléfono</strong><a href="tel:+17879927492" style="color:var(--gold-dark)">(787) 992-7492</a></div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">✉️</span>
+            <div><strong>Email</strong><a href="mailto:bracesbydrortiz@gmail.com" style="color:var(--gold-dark)">bracesbydrortiz@gmail.com</a></div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">🕐</span>
+            <div><strong>Horario</strong>Lun / Mar / Vie: 8–12 y 1–5 p.m.<br>Mié / Jue: 9–1 y 2–6 p.m.<br>1 sábado al mes: 8–12</div>
+          </div>
+          <div style="margin-top:1.75rem">
+            <a href="https://wa.me/17879927492?text=Hola%2C%20quiero%20agendar%20cita%20en%20Yauco." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display:inline-flex">Agendar en Yauco</a>
+          </div>
+        </div>
+        <div class="map-wrap reveal">
+          <iframe title="Ubicación OGO Braces Yauco"
+            src="https://maps.google.com/maps?q=9+Calle+Comercio+Yauco+PR+00698&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ FOOTER ════ -->
+  <footer class="footer" aria-label="Pie de página">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo">OGO Braces</span>
+          <span class="footer__logo-sub">Ortodoncia · Dorado & Yauco, PR</span>
+          <p>Ortiz Giuliani Orthodontics — práctica exclusiva de ortodoncia y ortopedia dentofacial. Board Certified, Platinum Invisalign Provider.</p>
+        </div>
+        <div>
+          <span class="footer__col-title">Servicios</span>
+          <ul class="footer__col-links">
+            <li><a href="#servicios">Invisalign</a></li>
+            <li><a href="#servicios">Brackets Tradicionales</a></li>
+            <li><a href="#servicios">Brackets Estéticos</a></li>
+            <li><a href="#servicios">Wild Smiles</a></li>
+            <li><a href="#servicios">In House Aligners</a></li>
+            <li><a href="#servicios">Blanqueamiento</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__col-title">Consultorio</span>
+          <ul class="footer__col-links">
+            <li><a href="#doctora">La Doctora</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#ubicacion">Ubicaciones</a></li>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__col-title">Contacto</span>
+          <ul class="footer__col-links">
+            <li><a href="https://wa.me/17872702737" target="_blank" rel="noopener noreferrer">WhatsApp Dorado</a></li>
+            <li><a href="https://wa.me/17879927492" target="_blank" rel="noopener noreferrer">WhatsApp Yauco</a></li>
+            <li><a href="#ubicacion">Doramar Plaza, Dorado</a></li>
+            <li><a href="#booking">Agendar consulta gratuita</a></li>
+            <li><a href="https://www.instagram.com/ogobraces/" target="_blank" rel="noopener noreferrer">@ogobraces</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026 Ortiz Giuliani Orthodontics · Ortodoncia · Dorado & Yauco, PR</p>
+        <div class="footer__socials">
+          <a href="https://www.instagram.com/ogobraces/" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="Instagram">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/ogodorado/" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="Facebook">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════ WHATSAPP FLOAT ════ -->
+  <a href="https://wa.me/17872702737?text=Hola%20Dra.%20Ortiz%2C%20me%20gustar%C3%ADa%20agendar%20una%20evaluaci%C3%B3n." target="_blank" rel="noopener noreferrer"
+     class="wa-float" id="wa-float" aria-label="Agendar por WhatsApp">
+    <svg class="wa-float__icon" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.117 1.534 5.849L0 24l6.335-1.512A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.814 9.814 0 01-5.003-1.373l-.359-.212-3.754.897.934-3.65-.235-.374A9.799 9.799 0 012.182 12C2.182 6.576 6.576 2.182 12 2.182S21.818 6.576 21.818 12 17.424 21.818 12 21.818z"/></svg>
+    <span class="wa-float__text">¿Hablamos?</span>
+  </a>
+
+  <script defer src="lib/gsap.min.js?v=20260628"></script>
+  <script defer src="lib/ScrollTrigger.min.js?v=20260628"></script>
+  <script defer src="main.js?v=20260628"></script>
+</body>
+</html>
